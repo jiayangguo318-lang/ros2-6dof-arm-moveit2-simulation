@@ -189,4 +189,4 @@ Potential future improvements include:
 
 B.Eng. in Agricultural Mechanization and Automation, Jiangsu University  
 
-Research interests: robotic mechanism design, robot modeling and control, robot prototyping, system integration, and intelligent manipulation.pulation.
+Research interests: robotic mechanism design, robot modeling and control, robot prototyping, system integration, and intelligent manipulation.
